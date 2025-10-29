@@ -10,7 +10,7 @@ import (
 	"time"
 )
 
-type Pembayaran struct {
+type Pembayaran struct { // Aplikasi Peminjaman 
 	Bulan      int
 	Tanggal    string
 	JumlahBayar float64
